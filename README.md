@@ -52,3 +52,8 @@ and line numbers. Use neutral labels when sharing reports publicly.
 The tool summarizes supplied ratings. Comparing models requires comparable
 examples and consistent scoring. The sample demonstrates the calculations
 with deliberately small, unmatched groups.
+
+
+## Duplicate ID test
+
+I ran the duplicate ID test on Windows, then temporarily disabled the duplicate check in a local copy. The test failed because the report included both `demo` and `other`, when only `demo` should appear. I restored the check and ran the full suite again. All 9 tests passed.
