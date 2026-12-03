@@ -1,0 +1,5 @@
+{"evaluation_id":"E01","model":"demo-a","rationale":"Answer matches the synthetic source and requested format.","scores":{"factuality":5,"instruction_following":4,"clarity":4}}
+{"evaluation_id":"E02","model":"demo-a","rationale":"Answer invents a date absent from the synthetic source.","scores":{"factuality":2,"instruction_following":5,"clarity":5}}
+{"evaluation_id":"E03","model":"demo-b","rationale":"Answer cites the synthetic source and follows the length limit.","scores":{"factuality":4,"instruction_following":4,"clarity":5}}
+{"evaluation_id":"E04","model":"demo-b","rationale":"Example of a reviewer input mistake.","scores":{"factuality":6,"instruction_following":4,"clarity":5}}
+{"evaluation_id":"E01","model":"demo-b","rationale":"Example of a duplicated identifier.","scores":{"factuality":4,"instruction_following":4,"clarity":5}}
